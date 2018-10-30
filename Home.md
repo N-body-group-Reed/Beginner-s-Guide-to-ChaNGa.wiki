@@ -1,4 +1,4 @@
-The Beginners Guide to ChaNGa
+A Beginners Guide to ChaNGa
 ==================================
  
 
