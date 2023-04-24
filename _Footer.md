@@ -1,4 +1,4 @@
-**installing ChaNGa -- step-by-step suggestions**
+**installing ChaNGa -- step-by-step suggestions: C. Hays**
 ***
 
 April 20, 2023
