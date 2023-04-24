@@ -11,7 +11,7 @@ a. Got it working on the ThinkPad first and transferred knowledge to Titan Threa
 
 b. Got testcosmo/run.sh working on both machines
 
-2. Supplemental Material #2 is basically correct with two issues
+2. Supplemental Material #2 of AJP article by J.W. Powell et al. 2023 -- on arXive -- is basically correct with two issues
 
 a. cmake is required to build Charm++; couldn’t find it on Titan Thread
 
